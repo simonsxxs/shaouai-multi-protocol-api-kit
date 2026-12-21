@@ -1,0 +1,23 @@
+# Environment variables and real local configs
+.env
+.env.*
+!.env.example
+configs/*.env
+!configs/*.env.example
+configs/config.toml
+
+# Logs and runtime files
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

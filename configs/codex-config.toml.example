@@ -1,0 +1,25 @@
+# ==============================================================================
+# 沙鸥 AI (https://aiapio.com) — OpenAI Codex CLI 零报错配置模板（/v1/responses）
+# ==============================================================================
+# 使用方法：
+#   1. 将本模板内容合并写入 ~/.codex/config.toml
+#   2. 在终端注入密钥环境变量（切勿将真实密钥明文写入 config.toml 或提交 Git）：
+#        export AIAPIO_API_KEY="<YOUR_API_KEY>"
+#      （如你更习惯使用 SHAOU_API_KEY，可同步修改下方 env_key 字段）
+#   3. 启动 codex 前建议先执行 `GET https://aiapio.com/v1/models` 核对模型 ID
+#
+# 协议工程特性：
+#   - 显式声明 wire_api = "responses"，直连原生 /v1/responses 端点
+#   - 首包输出前服务端自动发送保活帧，防止边缘网关 15 秒空闲断连
+#   - 支持 previous_response_id 续接会话（默认保留 2 小时；超 2 小时如遇
+#     400 previous_response_not_found 新开会话即可，非密钥失效）
+# ==============================================================================
+
+model_provider = "shaou"
+model = "gpt-5.4" # 请以 GET https://aiapio.com/v1/models 返回的当前可用模型 ID 为准（如 gpt-5.4 或 gpt-5.3-codex）
+
+[model_providers.shaou]
+name = "Shaou AI"
+base_url = "https://aiapio.com/v1"
+env_key = "AIAPIO_API_KEY"
+wire_api = "responses"
