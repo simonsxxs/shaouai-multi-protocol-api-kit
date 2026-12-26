@@ -1,23 +1,11 @@
-# Environment variables and real local configs
-.env
-.env.*
-!.env.example
-configs/*.env
-!configs/*.env.example
-configs/config.toml
-
-# Logs and runtime files
-*.log
-
-# Python
 __pycache__/
 *.py[cod]
 *$py.class
+dist/
+build/
+*.egg-info/
+.pytest_cache/
 .venv/
-venv/
-
-# OS & Editors
+.env
+API_MAP.md
 .DS_Store
-Thumbs.db
-.vscode/
-.idea/

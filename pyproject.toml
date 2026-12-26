@@ -1,0 +1,69 @@
+[build-system]
+requires = ["hatchling>=1.24.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "aiapio-kit"
+version = "0.2.0"
+description = "Zero-dependency CLI to verify OpenAI Chat / Claude Messages / OpenAI Responses gateways, generate Claude Code / Codex CLI / Cursor configs, and estimate multimodal AI video costs."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [
+  { name = "simon", email = "simonsxx@qq.com" },
+]
+keywords = [
+  "ai-agent",
+  "agent-skills",
+  "claude-code",
+  "codex-cli",
+  "cursor",
+  "openai-responses",
+  "anthropic-messages",
+  "llm-gateway",
+  "ai-video-cost",
+  "aiapio",
+  "shaouai",
+]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Software Development :: Build Tools",
+  "Topic :: Utilities",
+]
+dependencies = []
+
+[project.scripts]
+aiapio-kit = "aiapio_kit.cli:main"
+
+[project.urls]
+Homepage = "https://api.shaouai.com/"
+Repository = "https://github.com/simonsxxs/shaouai-multi-protocol-api-kit"
+Documentation = "https://aiapio.com/SKILL.md"
+"API Console" = "https://aiapio.com/"
+"Cost Calculator" = "https://api.shaouai.com/zh-CN/tools/api-cost-calculator/"
+"Issue Tracker" = "https://github.com/simonsxxs/shaouai-multi-protocol-api-kit/issues"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/aiapio_kit"]
+
+[tool.hatch.build.targets.sdist]
+include = [
+  "/src",
+  "/tests",
+  "/configs",
+  "/scripts",
+  "/SKILL.md",
+  "/README.md",
+  "/LICENSE",
+  "/pyproject.toml",
+]
