@@ -1,0 +1,55 @@
+name: Publish to npm
+
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test-and-pack:
+    name: Test & dry-run pack (Node.js CLI)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Run zero-dependency unit tests
+        working-directory: packages/npm-cli
+        run: npm test
+      - name: Run CLI smoke checks
+        working-directory: packages/npm-cli
+        run: npm run smoke
+      - name: Verify npm tarball contents
+        working-directory: packages/npm-cli
+        run: npm pack --dry-run
+
+  publish-npm:
+    name: Publish to npm (Trusted Publishing / NPM_TOKEN)
+    needs: [test-and-pack]
+    runs-on: ubuntu-latest
+    environment:
+      name: npm
+      url: https://www.npmjs.com/package/aiapio-kit
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+      - name: Verify npm version supports OIDC Trusted Publishing
+        run: node -v && npm -v
+      - name: Publish package to npm
+        working-directory: packages/npm-cli
+        env:
+          NPM_TOKEN: ${{ secrets.NPM_TOKEN }}
+        run: |
+          if [ -n "$NPM_TOKEN" ]; then
+            printf "//registry.npmjs.org/:_authToken=%s\n" "$NPM_TOKEN" > ~/.npmrc
+          fi
+          npm publish --provenance --access public

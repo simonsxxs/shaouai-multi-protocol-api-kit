@@ -1,0 +1,48 @@
+{
+  "name": "aiapio-kit",
+  "version": "0.2.0",
+  "description": "Zero-dependency Node.js CLI to configure Claude Code (/v1/messages), Codex CLI (/v1/responses), Cursor (/v1/chat/completions), verify 4 gateway endpoints, and estimate multimodal AI video costs.",
+  "type": "module",
+  "main": "./src/index.js",
+  "bin": {
+    "aiapio-kit": "./bin/aiapio-kit.js"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "smoke": "node ./bin/aiapio-kit.js --version && node ./bin/aiapio-kit.js init --tool codex --preset aiapio && node ./bin/aiapio-kit.js verify --dry-run --json && node ./bin/aiapio-kit.js estimate --format markdown"
+  },
+  "keywords": [
+    "ai-agent",
+    "agent-skills",
+    "claude-code",
+    "codex-cli",
+    "cursor",
+    "openai-responses",
+    "anthropic-messages",
+    "llm-gateway",
+    "ai-video-cost",
+    "aiapio",
+    "shaouai"
+  ],
+  "author": "simon <simonsxx@qq.com> (https://simonsxx.com)",
+  "license": "MIT",
+  "homepage": "https://api.shaouai.com/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/simonsxxs/shaouai-multi-protocol-api-kit.git",
+    "directory": "packages/npm-cli"
+  },
+  "bugs": {
+    "url": "https://github.com/simonsxxs/shaouai-multi-protocol-api-kit/issues"
+  },
+  "dependencies": {}
+}

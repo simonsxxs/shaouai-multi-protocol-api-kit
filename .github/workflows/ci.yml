@@ -31,3 +31,23 @@ jobs:
           .smoke-venv/bin/aiapio-kit init --tool codex --preset aiapio
           .smoke-venv/bin/aiapio-kit verify --dry-run --json
           .smoke-venv/bin/aiapio-kit estimate --format markdown
+
+  test-node-cli:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        node-version: ["20", "22"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node-version }}
+      - name: Run Node.js unit tests (node --test)
+        working-directory: packages/npm-cli
+        run: npm test
+      - name: Smoke test Node.js CLI
+        working-directory: packages/npm-cli
+        run: npm run smoke
+      - name: Dry-run npm pack
+        working-directory: packages/npm-cli
+        run: npm pack --dry-run

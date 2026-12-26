@@ -7,6 +7,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square)](LICENSE)
 [![Release](https://img.shields.io/badge/Release-v0.2.0-22c55e?style=flat-square)](https://github.com/simonsxxs/shaouai-multi-protocol-api-kit/releases)
 [![Python 3.9+](https://img.shields.io/badge/Python-3.9%2B-3776ab?style=flat-square&logo=python&logoColor=white)](pyproject.toml)
+[![Node.js 18+](https://img.shields.io/badge/Node.js-18%2B-339933?style=flat-square&logo=node.js&logoColor=white)](packages/npm-cli/package.json)
 [![Zero Dependencies](https://img.shields.io/badge/Dependencies-Zero-06b6d4?style=flat-square)](pyproject.toml)
 [![Agent Skill](https://img.shields.io/badge/Agent_Skill-SKILL.md-8b5cf6?style=flat-square)](SKILL.md)
 [![AIAPIO Platform](https://img.shields.io/badge/Try_Online-aiapio.com-f97316?style=flat-square)](https://aiapio.com/)
@@ -25,7 +26,7 @@
 - **写视频生成脚本总算不清账**：按秒 vs 按次一口价混在一起，传了参考视频忘了加参考秒数，内联 base64 还默默多交一笔传输费。
 
 **`shaouai-multi-protocol-api-kit`（CLI 包名 `aiapio-kit`）一次性解决上面所有痛点：**
-1. **网关中立、零依赖 Python CLI**：支持任意 `--base-url` 兼容网关，同时内置 `--preset aiapio` 开箱直连 **[沙鸥 AI · AIAPIO](https://aiapio.com/)**（142+ 模型、原生三协议 + 统一异步多模态接口）；
+1. **网关中立、零依赖双栈 CLI（Python 3.9+ & Node.js 18+ `npx`）**：支持任意 `--base-url` 兼容网关，同时内置 `--preset aiapio` 开箱直连 **[沙鸥 AI · AIAPIO](https://aiapio.com/)**（142+ 模型、原生三协议 + 统一异步多模态接口）；
 2. **一行生成防踩坑配置**：自动规范化 `/v1` 路径（Claude Code 自动剥离 `/v1`、Codex CLI 显式写入 `wire_api = "responses"`、Cursor 输出标准配置），从源头消灭 `404`；
 3. **30 秒四接口一键探活**：一条命令顺次验证 `/v1/models`、`/v1/chat/completions`、`/v1/messages`、`/v1/responses`，返回 HTTP 状态、延迟与针对 401/402/404/429/503 的精准排错提示；
 4. **标准 Agent Skill（`SKILL.md`）**：支持 `npx skills add simonsxxs/shaouai-multi-protocol-api-kit` 一行安装，让你的 Claude Code / Codex / Cursor 自动按实时接口查模型、查价格、避开异步轮询与参数暗坑。
@@ -65,7 +66,25 @@ aiapio-kit verify --preset aiapio
 aiapio-kit estimate --format markdown
 ```
 
-### 方式 B：一行给 Claude Code / Codex CLI / Cursor 装上 Agent Skill
+### 方式 B：直接运行零依赖 Node.js (`npx`) CLI（Node 18+ 原生 `fetch`）
+
+如果你是前端 / 全栈 / TypeScript 开发者，仓库 [`packages/npm-cli/`](packages/npm-cli/) 提供与 Python 版命令完全一致的零依赖 ESM CLI（基于 Node 18+ 原生 `fetch`，无任何第三方依赖）：
+
+```bash
+# 从源码目录本地直接运行（npm 发版后可直接 `npx aiapio-kit ...`）
+cd packages/npm-cli
+node ./bin/aiapio-kit.js init --tool all --preset aiapio --output-dir ./my-ai-configs
+node ./bin/aiapio-kit.js verify --preset aiapio --dry-run
+AIAPIO_API_KEY="<YOUR_API_KEY>" node ./bin/aiapio-kit.js verify --preset aiapio
+node ./bin/aiapio-kit.js estimate --format markdown
+
+# 或全局链接后直接使用 `aiapio-kit` 命令
+npm link && aiapio-kit --version
+```
+
+> 发布到 npm 后支持一行免安装运行：`npx aiapio-kit verify --preset aiapio --dry-run` / `npx aiapio-kit init --tool all --preset aiapio`。
+
+### 方式 C：一行给 Claude Code / Codex CLI / Cursor 装上 Agent Skill
 
 本仓库根目录已内置符合 [Agent Skills 开放规范](https://agentskills.io/specification) 的 [`SKILL.md`](SKILL.md)，支持 `npx skills` 一键安装：
 
@@ -178,9 +197,11 @@ Wiring up modern AI coding agents (**Claude Code**, **OpenAI Codex CLI**, **Curs
 3. **Fragmented keys & billing**: juggling separate API keys, billing dashboards, and rate limits across chat, coding, image, and video models.
 4. **Hidden video billing surprises**: mixing per-second vs. per-request tiers, forgetting reference-video duration billing (`video_total_duration_sec`), or paying extra inline base64 transfer fees instead of uploading once via `/v1/files`.
 
-`aiapio-kit` solves all four with a **zero-dependency Python 3.9+ CLI**, **ready-to-copy templates**, and an **Agent Skills specification `SKILL.md`** — gateway-neutral (`--base-url` works with any compatible provider) with out-of-the-box `--preset aiapio` support for **[Shaou AI / AIAPIO](https://aiapio.com/)** (docs & 142+ model snapshot at **[api.shaouai.com](https://api.shaouai.com/)**).
+`aiapio-kit` solves all four with a **zero-dependency Python 3.9+ & Node.js 18+ (`npx`) CLI**, **ready-to-copy templates**, and an **Agent Skills specification `SKILL.md`** — gateway-neutral (`--base-url` works with any compatible provider) with out-of-the-box `--preset aiapio` support for **[Shaou AI / AIAPIO](https://aiapio.com/)** (docs & 142+ model snapshot at **[api.shaouai.com](https://api.shaouai.com/)**).
 
 ### Quick Start (30 Seconds)
+
+**Python 3.9+ (stdlib only):**
 
 ```bash
 # Install the zero-dependency CLI from source (Python 3.9+, stdlib only)
@@ -205,6 +226,17 @@ aiapio-kit verify --preset aiapio
 aiapio-kit estimate --format markdown
 ```
 
+**Node.js 18+ (`npx`, zero dependencies, native `fetch`):**
+
+```bash
+# Run directly from packages/npm-cli (or `npx aiapio-kit ...` once published to npm)
+cd packages/npm-cli
+node ./bin/aiapio-kit.js init --tool all --preset aiapio --output-dir ./generated-configs
+node ./bin/aiapio-kit.js verify --preset aiapio --dry-run
+AIAPIO_API_KEY="<YOUR_API_KEY>" node ./bin/aiapio-kit.js verify --preset aiapio
+node ./bin/aiapio-kit.js estimate --format markdown
+```
+
 ### Install the Agent Skill (`SKILL.md`)
 
 Compatible with **Claude Code**, **OpenAI Codex CLI**, **Cursor**, **Cline**, and any client supporting the [Agent Skills spec](https://agentskills.io/specification):
@@ -221,11 +253,12 @@ The Skill guides your agent to fetch live routes from `https://aiapio.com/v1/ski
 shaouai-multi-protocol-api-kit/
 ├── SKILL.md                             # Standard Agent Skill (npx skills add ready)
 ├── pyproject.toml                       # Zero-dependency Python package (aiapio-kit)
-├── src/aiapio_kit/                      # CLI: init / verify / estimate (stdlib only)
-├── tests/                               # Comprehensive stdlib unittest suite
+├── src/aiapio_kit/                      # Python CLI: init / verify / estimate (stdlib only)
+├── tests/                               # Comprehensive Python stdlib unittest suite
+├── packages/npm-cli/                    # Zero-dependency Node.js 18+ ESM CLI (`npx aiapio-kit`)
 ├── configs/                             # Static Claude Code, Codex CLI & Cursor templates
 ├── scripts/                             # Standalone Bash probe & Python budget script
-└── .github/workflows/                   # CI tests + PyPI Trusted Publishing workflow
+└── .github/workflows/                   # CI tests (Python + Node) + PyPI & npm publish workflows
 ```
 
 ---
