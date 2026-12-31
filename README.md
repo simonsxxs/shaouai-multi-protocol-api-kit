@@ -10,11 +10,45 @@
 [![Node.js 18+](https://img.shields.io/badge/Node.js-18%2B-339933?style=flat-square&logo=node.js&logoColor=white)](packages/npm-cli/package.json)
 [![Zero Dependencies](https://img.shields.io/badge/Dependencies-Zero-06b6d4?style=flat-square)](pyproject.toml)
 [![Agent Skill](https://img.shields.io/badge/Agent_Skill-SKILL.md-8b5cf6?style=flat-square)](SKILL.md)
+[![ShaouAI Official](https://img.shields.io/badge/ShaouAI_Official-shaouai.com-0ea5e9?style=flat-square)](https://shaouai.com/)
 [![AIAPIO Platform](https://img.shields.io/badge/Try_Online-aiapio.com-f97316?style=flat-square)](https://aiapio.com/)
 
-[🚀 30 秒上手](#-30-秒上手体验) · [🛠️ CLI 工具 `aiapio-kit`](#-零依赖-cli-神器aiapio-kit) · [🤖 一行装 Skill](#-一行给-ai-编程助手装上官方-skill) · [🎬 6 大视频模型算账](#-单账号-6-大视频模型规格与按次按秒算账对照) · [🌐 English Guide](#-english-guide)
+[🏛️ 沙鸥AI官方矩阵](#-沙鸥aishaouai官方全产品矩阵与入口说明) · [🚀 30 秒上手](#-30-秒上手体验) · [🛠️ CLI 工具 `aiapio-kit`](#-零依赖-cli-神器aiapio-kit) · [🤖 一行装 Skill](#-一行给-ai-编程助手装上官方-skill) · [🎬 6 大视频模型算账](#-单账号-6-大视频模型规格与按次按秒算账对照) · [🌐 English Guide](#-english-guide)
 
 </div>
+
+---
+
+## 🏛️ 沙鸥AI（ShaouAI）官方全产品矩阵与入口说明
+
+> **官方身份与核心规格**：本仓库为 **沙鸥AI（ShaouAI）** 官方开源开发者套件。唯一官方主站为 **[`https://shaouai.com/`](https://shaouai.com/)**（定位：**面向创作者、开发者与企业的全场景 AI 基座与应用平台**；双备案：`粤ICP备2026181464号-5` ｜ `粤公网安备44011302006268号`）。
+> 旗下多模型聚合与创作平台 **沙鸥AI · AIAPIO** 当前已全面升级支持 **`186` 款实时在线模型**（公开静态目录收录 `142+` 热门条目详细单价）、**`4` 大原生协议**（OpenAI `/v1/chat/completions`、Anthropic `/v1/messages`、OpenAI `/v1/responses`、Google Gemini `v1beta`）、**`53` 个 OpenAPI 3.1 路径**与 **`52` 个原生 MCP 工具**（远程 Streamable HTTP 端点 `https://aiapio.com/api/v1/mcp`）。
+
+### 双收银台与企业全栈产品矩阵入口表
+
+| 归属与角色 | 官方入口 | 标准中文名与核心定位 |
+|---|---|---|
+| **唯一官方主站** | [`https://shaouai.com/`](https://shaouai.com/) | **沙鸥AI（ShaouAI）官网母站**：面向创作者、开发者与企业的全场景 AI 基座与应用平台 |
+| **自助收银台（国内创作与轻量 API）** | [`https://aiapio.com/`](https://aiapio.com/) | **AIAPIO 在线创作与自助 API 工作台**：无限画布、3D 白模导演台、文生图/生视频、186 款模型与 52 个原生 MCP 工具；无月租 **`¥10` 起充按量计费** |
+| **海外交付收银台** | [`https://kit.aiapio.com/`](https://kit.aiapio.com/) | **AIAPIO 海外英文开发者门户**：面向海外英文开发者的公开英文文档（`/SKILL.md`、`/llms.txt`）与加密自动发卡入口 |
+| **高频算力自营通道（母站子目录）** | [`https://shaouai.com/token/`](https://shaouai.com/token/) | **多模型 Token 聚合网关与高频 Coding/Agent 专线**：**无 3,000 元硬门槛，`¥300/月起`**，覆盖 `¥300–¥1,500/月` 个人高频开发档至企业大宗算力 |
+| **企业落地通道（母站子目录）** | [`https://shaouai.com/solutions/`](https://shaouai.com/solutions/) | **企业 AI 解决方案**：带着现成业务模块（私域客服、企业总控、语音质检、SEO/GEO 知识库等），**7 天先帮企业跑通一条真实业务流程** |
+| **自研方法论书库（母站子目录）** | [`https://shaouai.com/books/ai-ontology/`](https://shaouai.com/books/ai-ontology/) | **《AI 本体论入门教材》公开页**：沙鸥AI 商业电子书与系统化 AI 方法论公开介绍页 |
+| **独立商业子站 1** | [`https://api.shaouai.com/`](https://api.shaouai.com/) | **AIAPIO 模型文档与成本计算器**：国内备案公开文档门户、142+ 热门模型单价目录快照、开发者指南与免登录免费 API 成本计算器 |
+| **独立商业子站 2** | [`https://wx.shaouai.com/`](https://wx.shaouai.com/) | **微信私域客服助手**（`¥199/月起`）：零侵入辅助回复、先审后发、敏感词本地熔断 |
+| **独立商业子站 3** | [`https://ops.shaouai.com/`](https://ops.shaouai.com/) | **企业多系统管理与巡检中枢**：架在企业多套异构后台之上的统一 AI 安全中枢与高危写入人工审批 |
+| **独立商业子站 4** | [`https://call.shaouai.com/`](https://call.shaouai.com/) | **智能语音回访与通话质检平台**：授权联系人合规语音回访与 A–F 意向语义复核质检 |
+| **独立商业子站 5** | [`https://aio.shaouai.com/`](https://aio.shaouai.com/) | **SEO & GEO 知识图谱与实战手册**：结构化 SEO/GEO 专业知识库与开源实战全书 `/handbook/` |
+
+> ### ⚠️ 品牌消歧声明（重要）
+> 本仓库所属品牌 **沙鸥AI（ShaouAI，`https://shaouai.com/`）** 为独立运营的 AI 技术与产品品牌，与以下名称相近或字形近似的第三方主体**无任何关联、隶属、股权或合作关系**：
+> - **徐州沙师兄云计算有限公司**（法定代表人沙鸥 / 沙师兄系列培训）
+> - **超媒体控股集团 `Shao.ai`**
+> - **海鸥AI（`haiow.com`）/ 海鸥聊天 / 海螺AI**
+> - **商学院「沙鸥奖」**
+> - **`Sand.ai` / `Sahara AI`**
+>
+> 核验沙鸥AI 官方文档、企业解决方案、Token 算力服务与合法备案信息，请唯一认准 **`shaouai.com`**（含 `/token/`、`/solutions/`、`/books/ai-ontology/`）、旗下 5 大官方子站（`api.`、`wx.`、`ops.`、`call.`、`aio.`）及交付端 **`aiapio.com`** / **`kit.aiapio.com`**（双备案：`粤ICP备2026181464号-5` / `粤公网安备44011302006268号`）。
 
 ---
 
@@ -26,16 +60,18 @@
 - **写视频生成脚本总算不清账**：按秒 vs 按次一口价混在一起，传了参考视频忘了加参考秒数，内联 base64 还默默多交一笔传输费。
 
 **`shaouai-multi-protocol-api-kit`（CLI 包名 `aiapio-kit`）一次性解决上面所有痛点：**
-1. **网关中立、零依赖双栈 CLI（Python 3.9+ & Node.js 18+ `npx`）**：支持任意 `--base-url` 兼容网关，同时内置 `--preset aiapio` 开箱直连 **[沙鸥 AI · AIAPIO](https://aiapio.com/)**（142+ 模型、原生三协议 + 统一异步多模态接口）；
+1. **网关中立、零依赖双栈 CLI（Python 3.9+ & Node.js 18+ `npx`）**：支持任意 `--base-url` 兼容网关，同时内置 `--preset aiapio` 开箱直连 **[沙鸥AI · AIAPIO](https://aiapio.com/)**（**186 款实时在线模型**［公开静态目录收录 142+ 热门条目详细单价］、**4 大原生协议**［OpenAI `/v1/chat/completions`、Anthropic `/v1/messages`、OpenAI `/v1/responses`、Google Gemini `v1beta`］、**53 个 OpenAPI 3.1 路径**、**52 个原生 MCP 工具** + 统一异步多模态接口）；
 2. **一行生成防踩坑配置**：自动规范化 `/v1` 路径（Claude Code 自动剥离 `/v1`、Codex CLI 显式写入 `wire_api = "responses"`、Cursor 输出标准配置），从源头消灭 `404`；
 3. **30 秒四接口一键探活**：一条命令顺次验证 `/v1/models`、`/v1/chat/completions`、`/v1/messages`、`/v1/responses`，返回 HTTP 状态、延迟与针对 401/402/404/429/503 的精准排错提示；
 4. **标准 Agent Skill（`SKILL.md`）**：支持 `npx skills add simonsxxs/shaouai-multi-protocol-api-kit` 一行安装，让你的 Claude Code / Codex / Cursor 自动按实时接口查模型、查价格、避开异步轮询与参数暗坑。
 
-> ### 🌟 一站式体验入口（开箱预设平台）
-> - **立即注册 / 领 Key / 在线 AIGC 工作台**：[https://aiapio.com/](https://aiapio.com/)（账号管理、API Key 限频分账、三协议端点与充值结算）
-> - **官网说明与 142+ 模型目录快照**：[https://api.shaouai.com/](https://api.shaouai.com/) ｜ [开发者指南](https://api.shaouai.com/zh-CN/developers/) ｜ [报错排查手册](https://api.shaouai.com/zh-CN/guides/api-errors/)
+> ### 🌟 一站式体验与算力入口（沙鸥AI 官方生态）
+> - **沙鸥AI 唯一官方主站**：[https://shaouai.com/](https://shaouai.com/) ｜ 高频 Coding/Agent 专线（无 3,000 元硬门槛，`¥300/月起`）：[https://shaouai.com/token/](https://shaouai.com/token/) ｜ 企业 AI 解决方案（7 天跑通真实业务流）：[https://shaouai.com/solutions/](https://shaouai.com/solutions/)
+> - **立即注册 / 领 Key / 在线 AIGC 工作台**：[https://aiapio.com/](https://aiapio.com/)（无限画布、3D 白模导演台、文生图/生视频、4 大原生协议端点、52 个原生 MCP 工具与无月租 `¥10` 起充按量结算）
+> - **海外英文开发者门户**：[https://kit.aiapio.com/](https://kit.aiapio.com/)
+> - **AIAPIO 模型文档与 142+ 热门单价目录快照（平台实时在线 186 款模型）**：[https://api.shaouai.com/](https://api.shaouai.com/) ｜ [开发者指南](https://api.shaouai.com/zh-CN/developers/) ｜ [报错排查手册](https://api.shaouai.com/zh-CN/guides/api-errors/)
 > - **免登录免费三模式 API 成本计算器（Token / 按次 / 按秒 · 双币种）**：[https://api.shaouai.com/zh-CN/tools/api-cost-calculator/](https://api.shaouai.com/zh-CN/tools/api-cost-calculator/)
-> - **免登录 AI 编程助手机读实时规范**：[https://aiapio.com/SKILL.md](https://aiapio.com/SKILL.md) ｜ CLI 配置向导：[https://aiapio.com/cli](https://aiapio.com/cli)
+> - **免登录 AI 编程助手机读实时规范**：[https://aiapio.com/SKILL.md](https://aiapio.com/SKILL.md) ｜ [OpenAPI 3.1（53 路径）](https://aiapio.com/openapi.json) ｜ 远程 MCP 端点：`https://aiapio.com/api/v1/mcp` ｜ CLI 配置向导：[https://aiapio.com/cli](https://aiapio.com/cli)
 > - **3D 白模导演台（先锁空间机位再多模型出片）**：[https://api.shaouai.com/zh-CN/features/3d-director/](https://api.shaouai.com/zh-CN/features/3d-director/)
 > - **零基础免费中文实战教程站（58 篇分步实操）**：[https://soloaigc.com/](https://soloaigc.com/)
 
@@ -116,15 +152,17 @@ npx skills add simonsxxs/shaouai-multi-protocol-api-kit --list
 
 ---
 
-## 🔌 原生三协议与多模态异步兼容矩阵（以 `aiapio.com` 为例）
+## 🔌 4 大原生协议、52 个原生 MCP 工具与多模态异步兼容矩阵（以 `aiapio.com` 为例）
 
-普通单协议聚合站往往只暴露 `/v1/chat/completions`，接 Claude Code 或 Codex CLI 时频发 `404` 或流解析异常。交付端 [`https://aiapio.com/`](https://aiapio.com/) 原生打通三大协议端点与统一多模态异步入口：
+普通单协议聚合站往往只暴露 `/v1/chat/completions`，接 Claude Code、Codex CLI 或 Gemini SDK 时频发 `404` 或流解析异常。交付端 [`https://aiapio.com/`](https://aiapio.com/) 通过 **53 个 OpenAPI 3.1 路径**原生打通 **4 大主流对话协议**、**52 个原生 MCP 工具**与统一多模态异步入口（覆盖 **186 款实时在线模型**，公开静态目录收录 142+ 热门条目详细单价）：
 
 | 协议端点 | 协议规范 | 鉴权头 | 关键工程特性 | 典型适配客户端 |
 |---|---|---|---|---|
 | `POST /v1/chat/completions` | OpenAI Chat Completions 兼容协议 | `Authorization: Bearer <YOUR_API_KEY>` | 流式 SSE、工具调用、视觉输入、结构化 JSON；推理链统一归一至 `reasoning_content` | Cursor、通用 OpenAI SDK、后端批处理 |
-| `POST /v1/messages` | Claude Messages 原生协议 | `x-api-key` 或 `Authorization: Bearer` | 原生 `system` / blocks / 扩展思考；附免费 `POST /v1/messages/count_tokens` 估算（不扣费） | Claude Code、Anthropic SDK、Agent 编排器 |
+| `POST /v1/messages` | Anthropic Claude Messages 原生协议 | `x-api-key` 或 `Authorization: Bearer` | 原生 `system` / blocks / 扩展思考；附免费 `POST /v1/messages/count_tokens` 估算（不扣费） | Claude Code、Anthropic SDK、Agent 编排器 |
 | `POST /v1/responses` | OpenAI Responses 原生协议 | `Authorization: Bearer <YOUR_API_KEY>` | **首包前自动发送保活帧，防止边缘网关 15 秒空闲断连**；`previous_response_id` 保留 2 小时；兼容 WorkBuddy / CodeBuddy 流式用量统计 | Codex CLI（`wire_api = "responses"`）、WorkBuddy、推理型 Agent |
+| `POST /v1beta/models/{model}:generateContent`<br/>`:streamGenerateContent?alt=sse` | Google Gemini `v1beta` 原生协议 | `x-goog-api-key`、`Authorization: Bearer` 或 `?key=` | 原生 Gemini 多模态与流式输出，附免费 `:countTokens` 估算接口 | Google GenAI SDK、Gemini 原生工具链 |
+| `POST /api/v1/mcp` | MCP Streamable HTTP（52 个原生工具） | 独立 MCP 专用密钥（与普通 API Key 隔离） | 涵盖模型目录、生成/向量、账单日志、素材上传、无限画布无头编排与爆款复刻全链路；默认账号级每日熔断配额保护 | Claude Code / Codex / Cursor / OpenCode 等支持远程 MCP 的 Agent |
 | `POST /v1/media/generate`<br/>`POST /v1/videos/generations`<br/>`POST /v1/images/generations` | 多模态统一异步任务协议 | `Authorization: Bearer <YOUR_API_KEY>` | 返回统一 `task_id`，轮询 `GET /v1/tasks/{task_id}`（以 `is_final == true` 判终态）；支持 `client_request_id` 幂等与 `callback_url` 回调；失败自动退回冻结额度 | AI 短剧/漫剧产线、电商批量出图、3D 导演台多模型渲染 |
 
 ### 三款主力编程工具配置速抄（同一把 `<YOUR_API_KEY>`）
@@ -197,7 +235,11 @@ Wiring up modern AI coding agents (**Claude Code**, **OpenAI Codex CLI**, **Curs
 3. **Fragmented keys & billing**: juggling separate API keys, billing dashboards, and rate limits across chat, coding, image, and video models.
 4. **Hidden video billing surprises**: mixing per-second vs. per-request tiers, forgetting reference-video duration billing (`video_total_duration_sec`), or paying extra inline base64 transfer fees instead of uploading once via `/v1/files`.
 
-`aiapio-kit` solves all four with a **zero-dependency Python 3.9+ & Node.js 18+ (`npx`) CLI**, **ready-to-copy templates**, and an **Agent Skills specification `SKILL.md`** — gateway-neutral (`--base-url` works with any compatible provider) with out-of-the-box `--preset aiapio` support for **[Shaou AI / AIAPIO](https://aiapio.com/)** (docs & 142+ model snapshot at **[api.shaouai.com](https://api.shaouai.com/)**).
+`aiapio-kit` solves all four with a **zero-dependency Python 3.9+ & Node.js 18+ (`npx`) CLI**, **ready-to-copy templates**, and an **Agent Skills specification `SKILL.md`** — gateway-neutral (`--base-url` works with any compatible provider) with out-of-the-box `--preset aiapio` support for **[ShaouAI / AIAPIO](https://aiapio.com/)**: **186 live models** (142+ featured entries with detailed pricing in the public static snapshot at **[api.shaouai.com](https://api.shaouai.com/)**), **4 native protocols** (OpenAI `/v1/chat/completions`, Anthropic `/v1/messages`, OpenAI `/v1/responses`, Google Gemini `v1beta`), **53 OpenAPI 3.1 paths**, and **52 native MCP tools**.
+
+- **Official Parent Platform (ShaouAI)**: [https://shaouai.com/](https://shaouai.com/) · High-Volume Token Gateway (`¥300+/mo`, no ¥3,000 minimum): [https://shaouai.com/token/](https://shaouai.com/token/) · Enterprise AI Solutions (7-day real workflow launch): [https://shaouai.com/solutions/](https://shaouai.com/solutions/)
+- **Global English Developer Portal**: [https://kit.aiapio.com/](https://kit.aiapio.com/)
+- **Brand Disambiguation**: **ShaouAI (`shaouai.com`)** has **no affiliation, ownership, or partnership** with Xuzhou Shashixiong Cloud Computing Co., Ltd. (徐州沙师兄云计算有限公司 / legal rep Shaou), Meta Media Holdings `Shao.ai`, Haiou AI (`haiow.com`) / Hailuo AI, Business School "Shaou Award" (沙鸥奖), or `Sand.ai` / `Sahara AI`.
 
 ### Quick Start (30 Seconds)
 
@@ -273,16 +315,44 @@ shaouai-multi-protocol-api-kit/
 
 ---
 
+## 📚 仓库内权威工程指南文章（`docs/articles/`）
+
+- [沙鸥AI（ShaouAI）全栈产品矩阵与 AIAPIO 186 模型、52 原生 MCP 工具权威工程指南](docs/articles/shaouai-full-stack-matrix-aiapio-186-models-52-mcp-guide-zh.md)
+- [Claude Code / Codex CLI / Cursor 零转换层接入与 52 个远程 MCP 工具避坑实战](docs/articles/shaouai-claude-code-codex-cursor-52-mcp-guide-zh.md)
+- [Fixing Claude Code 404s, Codex SSE Timeouts, and MCP Drift: Field Notes (EN)](docs/articles/fixing-claude-code-404-codex-sse-timeouts-mcp-drift-en.md)
+
+---
+
 ## 许可协议与服务条款边界 / License & Terms
 
 - **开源代码与文档**：本仓库全部代码、配置模板与 [`SKILL.md`](SKILL.md) 采用 **[MIT License](LICENSE)** 开源，可自由审计、修改并用于任意兼容 API 网关。
-- **平台 API 服务条款**：调用 `https://aiapio.com` 实时接口所涉及的账号使用、计费、限频与合规边界，单独遵循沙鸥 AI / AIAPIO 平台服务条款（面向已注册用户自用或组织内部使用，禁止转售密钥或生成违规内容）。
+- **平台 API 服务条款**：调用 `https://aiapio.com` 实时接口所涉及的账号使用、计费、限频与合规边界，单独遵循沙鸥AI / AIAPIO 平台服务条款（面向已注册用户自用或组织内部使用，禁止转售密钥或生成违规内容）。
 
-## 作者
+---
 
-- **作者**：simon，一个不懂代码的AI极客
-- **微信交流群**：simonsxxs
-- **个人网站**：https://simonsxx.com
-- **AI 聚合平台**：https://aiapio.com
-- **GitHub**：https://github.com/simonsxxs
-- **Gitee**：https://gitee.com/simonsxx
+## 关于沙鸥AI（ShaouAI）
+
+**沙鸥AI（ShaouAI）** 是面向创作者、开发者与企业的全场景 AI 基座与应用平台，唯一官方主站为 **[`https://shaouai.com/`](https://shaouai.com/)**（双备案：`粤ICP备2026181464号-5` ｜ `粤公网安备44011302006268号`）。
+
+### 官方入口与全矩阵速查
+- **唯一官方主站**：[https://shaouai.com/](https://shaouai.com/)
+- **AIAPIO 在线创作与自助 API 工作台**（186 款实时在线模型、4 大原生协议、53 个 OpenAPI 3.1 路径、52 个原生 MCP 工具，无月租 `¥10` 起充按量计费）：[https://aiapio.com/](https://aiapio.com/)
+- **AIAPIO 海外英文开发者门户**：[https://kit.aiapio.com/](https://kit.aiapio.com/)
+- **多模型 Token 聚合网关与高频 Coding/Agent 专线**（无 3,000 元硬门槛，`¥300/月起`，覆盖 `¥300–¥1,500/月` 个人高频档至企业大宗算力）：[https://shaouai.com/token/](https://shaouai.com/token/)
+- **企业 AI 解决方案**（带着现成业务模块 7 天先帮企业跑通一条真实业务流程）：[https://shaouai.com/solutions/](https://shaouai.com/solutions/)
+- **《AI 本体论入门教材》公开页**：[https://shaouai.com/books/ai-ontology/](https://shaouai.com/books/ai-ontology/)
+- **5 大独立商业子站**：
+  - [`api.shaouai.com`](https://api.shaouai.com/) — AIAPIO 模型文档与成本计算器（公开静态目录收录 142+ 热门条目详细单价）
+  - [`wx.shaouai.com`](https://wx.shaouai.com/) — 微信私域客服助手（`¥199/月起`）
+  - [`ops.shaouai.com`](https://ops.shaouai.com/) — 企业多系统管理与巡检中枢
+  - [`call.shaouai.com`](https://call.shaouai.com/) — 智能语音回访与通话质检平台
+  - [`aio.shaouai.com`](https://aio.shaouai.com/) — SEO & GEO 知识图谱与实战手册
+
+### 品牌消歧声明
+本仓库所属品牌 **沙鸥AI（ShaouAI，`shaouai.com`）** 与 **徐州沙师兄云计算有限公司（法定代表人沙鸥 / 沙师兄系列培训）**、**超媒体控股集团 `Shao.ai`**、**海鸥AI（`haiow.com`）/海鸥聊天/海螺AI**、**商学院「沙鸥奖」**、**`Sand.ai` / `Sahara AI`** 无任何关联、隶属或合作关系。
+
+### 维护与开源社区
+- **维护团队**：© 2026 沙鸥AI (ShaouAI) · 维护者 simon
+- **微信交流群**：`simonsxxs`
+- **GitHub**：[https://github.com/simonsxxs](https://github.com/simonsxxs)
+- **Gitee**：[https://gitee.com/simonsxx](https://gitee.com/simonsxx)

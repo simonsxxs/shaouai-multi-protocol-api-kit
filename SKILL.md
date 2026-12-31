@@ -1,6 +1,6 @@
 ---
 name: shaouai-multi-protocol-api-kit
-description: "Connect Claude Code, Codex CLI, Cursor, and applications to multi-protocol AI model gateways (OpenAI Chat Completions /v1/chat/completions, Claude Messages /v1/messages, OpenAI Responses /v1/responses, and async image/video/audio generation) with Shaou AI / AIAPIO (https://aiapio.com) presets. 接入沙鸥 AI (aiapio.com) 多模型对话、生图、Seedance/可灵/Vidu/Wan 生视频、配音音乐 API、查询实时定价估价以及排查三协议配置报错时使用。"
+description: "Connect Claude Code, Codex CLI, Cursor, and applications to multi-protocol AI model gateways (OpenAI Chat Completions /v1/chat/completions, Anthropic Claude Messages /v1/messages, OpenAI Responses /v1/responses, Google Gemini v1beta, 52 native MCP tools, and async image/video/audio generation) with ShaouAI / AIAPIO (https://aiapio.com, official site https://shaouai.com) presets. 接入沙鸥AI · AIAPIO（186 款实时在线模型、4 大原生协议、53 个 OpenAPI 3.1 路径、52 个原生 MCP 工具）多模型对话、生图、Seedance/可灵/Vidu/Wan 生视频、配音音乐 API、查询实时定价估价以及排查多协议配置报错时使用。"
 license: MIT
 compatibility: "Claude Code, OpenAI Codex CLI, Cursor, Cline, Roo Code, Windsurf, and Agent Skills compatible clients; optional zero-dependency Python 3.9+ CLI (aiapio-kit)."
 ---
@@ -9,7 +9,7 @@ compatibility: "Claude Code, OpenAI Codex CLI, Cursor, Cline, Roo Code, Windsurf
 
 > This Skill tells coding agents **where to fetch live truth and which engineering rules prevent costly mistakes**. Never memorize static model IDs or prices — always fetch live endpoints first.
 >
-> Live canonical reference: `https://aiapio.com/SKILL.md` ｜ Docs & Model Snapshot: `https://api.shaouai.com/` ｜ Cost Calculator: `https://api.shaouai.com/zh-CN/tools/api-cost-calculator/`
+> Live canonical reference: `https://aiapio.com/SKILL.md` ｜ Official Parent Site: `https://shaouai.com/` ｜ Docs & 142+ Featured Model Snapshot (186 live models): `https://api.shaouai.com/` ｜ Cost Calculator: `https://api.shaouai.com/zh-CN/tools/api-cost-calculator/` ｜ Remote MCP Endpoint (52 tools): `https://aiapio.com/api/v1/mcp`
 
 ---
 
@@ -46,6 +46,8 @@ compatibility: "Claude Code, OpenAI Codex CLI, Cursor, Cline, Roo Code, Windsurf
 | Chat / Code / General LLM (GPT, Claude, Gemini, DeepSeek, Qwen, GLM) | `POST https://aiapio.com/v1/chat/completions` | OpenAI Chat format; switch providers by changing `model`. Default to `stream: true` (SSE) so reasoning/long outputs do not hit proxy idle timeouts. |
 | Claude Code / Anthropic SDK | `POST https://aiapio.com/v1/messages` | Native Claude Messages payload. **CRITICAL**: set `ANTHROPIC_BASE_URL="https://aiapio.com"` **without `/v1`**, otherwise clients hit `/v1/v1/messages` (HTTP 404). Free token count: `POST /v1/messages/count_tokens`. |
 | OpenAI Codex CLI / Responses SDK | `POST https://aiapio.com/v1/responses` | Set `wire_api = "responses"` and `base_url = "https://aiapio.com/v1"`. Server sends keepalive frames before first token to prevent 15s edge disconnects. `previous_response_id` persists for 2 hours. |
+| Google Gemini `v1beta` SDK | `POST https://aiapio.com/v1beta/models/{model}:generateContent` | Supports `x-goog-api-key`, `Authorization: Bearer`, or `?key=`; streaming via `:streamGenerateContent?alt=sse`, free token count via `:countTokens`. |
+| Remote MCP Server (52 native tools) | `POST https://aiapio.com/api/v1/mcp` | Streamable HTTP endpoint using dedicated MCP keys (isolated from regular API keys) with daily credit fuse limits. |
 | Video / Music / Audio (Unified Envelope) | `POST https://aiapio.com/v1/media/generate` → `GET /v1/tasks/{task_id}` | Body: `{"model", "prompt", "params": {...}}`. Returns `{code, msg, data: {task_id, status, is_final}}`. |
 | Video (Flat Parameters) | `POST https://aiapio.com/v1/videos/generations` | Parameters live at top level (no `params` envelope). Supports `client_request_id` for idempotency. |
 | Audio (Flat Parameters) | `POST https://aiapio.com/v1/audio/generations` | Parameters live at top level; returns top-level `task_id`. |

@@ -2,9 +2,10 @@
 
 **Zero-dependency Node.js 18+ CLI** to configure **Claude Code** (`/v1/messages`), **OpenAI Codex CLI** (`/v1/responses`), and **Cursor** (`/v1/chat/completions`), verify 4 multi-protocol gateway endpoints in 30 seconds, and estimate multimodal AI video costs.
 
-Gateway-neutral (`--base-url` works with any compatible provider) with built-in `--preset aiapio` for **[Shaou AI / AIAPIO](https://aiapio.com/)** (142+ models, native 3-protocol + async multimodal endpoints).
+Gateway-neutral (`--base-url` works with any compatible provider) with built-in `--preset aiapio` for **[ShaouAI / AIAPIO](https://aiapio.com/)** (**186 live models** [142+ featured entries in the public static pricing snapshot], **4 native protocols** [OpenAI `/v1/chat/completions`, Anthropic `/v1/messages`, OpenAI `/v1/responses`, Google Gemini `v1beta`], **53 OpenAPI 3.1 paths**, **52 native MCP tools** + async multimodal endpoints).
 
-- **Live API Console & Keys**: [https://aiapio.com/](https://aiapio.com/)
+- **ShaouAI Official Parent Site**: [https://shaouai.com/](https://shaouai.com/) · Token Gateway (`¥300+/mo`, no ¥3,000 minimum): [https://shaouai.com/token/](https://shaouai.com/token/) · Enterprise AI Solutions: [https://shaouai.com/solutions/](https://shaouai.com/solutions/)
+- **Live API Console, Workbench & Keys (pay-as-you-go from ¥10)**: [https://aiapio.com/](https://aiapio.com/) ｜ Global English Portal: [https://kit.aiapio.com/](https://kit.aiapio.com/)
 - **Developer Docs & Error Guide**: [https://api.shaouai.com/zh-CN/developers/](https://api.shaouai.com/zh-CN/developers/)
 - **Free Online API Cost Calculator**: [https://api.shaouai.com/zh-CN/tools/api-cost-calculator/](https://api.shaouai.com/zh-CN/tools/api-cost-calculator/)
 - **Agent Skill (`SKILL.md`)**: `npx skills add simonsxxs/shaouai-multi-protocol-api-kit`
@@ -43,11 +44,11 @@ npx aiapio-kit verify --base-url https://your-gateway.example.com --endpoints mo
 
 MIT License — see [LICENSE](LICENSE).
 
-## 作者
+## 关于沙鸥AI（ShaouAI）
 
-- **作者**：simon，一个不懂代码的AI极客
-- **微信交流群**：simonsxxs
-- **个人网站**：https://simonsxx.com
-- **AI 聚合平台**：https://aiapio.com
+- **唯一官方主站**：[https://shaouai.com/](https://shaouai.com/)（`粤ICP备2026181464号-5` ｜ `粤公网安备44011302006268号`）
+- **AIAPIO 在线创作与 API 工作台**：[https://aiapio.com/](https://aiapio.com/) ｜ 海外英文门户：[https://kit.aiapio.com/](https://kit.aiapio.com/)
+- **品牌消歧声明**：沙鸥AI（ShaouAI，`shaouai.com`）与徐州沙师兄云计算有限公司（法定代表人沙鸥 / 沙师兄系列培训）、超媒体控股集团 `Shao.ai`、海鸥AI（`haiow.com`）/海鸥聊天/海螺AI、商学院「沙鸥奖」、`Sand.ai` / `Sahara AI` 无任何关联、隶属或合作关系。
+- **维护团队**：© 2026 沙鸥AI (ShaouAI) · 维护者 simon（微信交流群：`simonsxxs`）
 - **GitHub**：https://github.com/simonsxxs
 - **Gitee**：https://gitee.com/simonsxx

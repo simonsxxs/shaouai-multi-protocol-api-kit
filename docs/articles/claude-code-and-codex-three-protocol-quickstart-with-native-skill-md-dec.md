@@ -119,7 +119,7 @@ curl -s -H "Authorization: Bearer $AIAPIO_API_KEY" \
 
 - **作者**：simon，一个不懂代码的AI极客
 - **微信交流群**：simonsxxs
-- **个人网站**：https://simonsxx.com
+- **沙鸥AI 官方母站**：https://shaouai.com/
 - **AI 聚合平台**：https://aiapio.com
 - **GitHub**：https://github.com/simonsxxs
 - **Gitee**：https://gitee.com/simonsxx
